@@ -2,6 +2,11 @@
 
 Research Director at Inserm · LaTIM · Brest, France
 
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1669-7140)
+[![OpenAlex](https://img.shields.io/badge/OpenAlex-555555)](https://openalex.org/A5028479581)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=N8ho8nQAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gwenol%C3%A9-quellec-19527314a/)
+
 *Research, software, and a few creative detours.*
 
 ## General-purpose software

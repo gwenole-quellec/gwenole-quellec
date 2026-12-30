@@ -42,39 +42,6 @@ Remote orchestration of reproducible Python experiments on Linux machines throug
 
 [PyPI](https://pypi.org/project/hermine/) · `pip install hermine`
 
-## Tools for researchers
-
-### [Paperazzi](https://github.com/gwenole-quellec/paperazzi)
-
-Collect, deduplicate, curate and showcase a research team's publications.
-
-```text
-          _____
-    _____|_____|_____
-   /  _              \
-  |  |_|    .---.     |
-  |        / === \    |     One team.
-  |       |  ===  |   |     Many papers.
-  |        \ === /    |     No duplicates.
-  |_________'---'_____|
-```
-
-### [Structura](https://github.com/gwenole-quellec/structura)
-
-A compositional layout system for clean, predictable LaTeX Beamer slides.
-
-```text
-        +-------+
-        | o   o |
-        |  ___  |
-    +---+-------+---+     Explicit composition.
-    |   | +---+ |   |     Predictable layout.
-    |   | +---+ |   |     Clean slides.
-    +---+-------+---+
-        |   |   |
-        +---+---+
-```
-
 ## Research software
 
 ### [CLSM](https://github.com/gwenole-quellec/clsm)
@@ -129,6 +96,39 @@ Reproducible evaluations of statistical uncertainty and power in AI screening st
 ```
 
 [Preprint](https://doi.org/10.21203/rs.3.rs-9601448/v1)
+
+## Tools for researchers
+
+### [Paperazzi](https://github.com/gwenole-quellec/paperazzi)
+
+Collect, deduplicate, curate and showcase a research team's publications.
+
+```text
+          _____
+    _____|_____|_____
+   /  _              \
+  |  |_|    .---.     |
+  |        / === \    |     One team.
+  |       |  ===  |   |     Many papers.
+  |        \ === /    |     No duplicates.
+  |_________'---'_____|
+```
+
+### [Structura](https://github.com/gwenole-quellec/structura)
+
+A compositional layout system for clean, predictable LaTeX Beamer slides.
+
+```text
+        +-------+
+        | o   o |
+        |  ___  |
+    +---+-------+---+     Explicit composition.
+    |   | +---+ |   |     Predictable layout.
+    |   | +---+ |   |     Clean slides.
+    +---+-------+---+
+        |   |   |
+        +---+---+
+```
 
 ## Creative projects
 
